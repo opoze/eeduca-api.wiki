@@ -1,0 +1,8 @@
+# Bem vindo ao wiki da API do **eeduca**!
+
+Aqui você vai encontrar a documentação sobre os endpoints disponíveis na API para criação e autenticação de usuários, bem como da criação de grupos e envio de mensagens.
+
+## Seções
+* [Autenticação](https://github.com/opoze/eeduca-app/wiki/Autenticacao)
+* [Usuários](https://github.com/opoze/eeduca-app/wiki/Usuarios)
+* [Grupos](https://github.com/opoze/eeduca-app/wiki/Grupos)
