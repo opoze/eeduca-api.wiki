@@ -4,5 +4,5 @@ Aqui você vai encontrar a documentação sobre os endpoints disponíveis na API
 
 ## Seções
 * [Autenticação](https://github.com/opoze/eeduca-api/wiki/Autentica%C3%A7%C3%A3o)
-* [Usuários](https://github.com/opoze/eeduca-app/wiki/Usuarios)
-* [Grupos](https://github.com/opoze/eeduca-app/wiki/Grupos)
+* [Usuários](https://github.com/opoze/eeduca-api/wiki/Usuarios)
+* [Grupos](https://github.com/opoze/eeduca-api/wiki/Grupos)
